@@ -1,0 +1,5 @@
+{
+  "name": "Copy of MEASTRO Threat Architect",
+  "description": "AI-powered threat modeling platform using the MEASTRO framework to analyze OT/ICS case studies and generate structured threat reports.",
+  "requestFramePermissions": []
+}
